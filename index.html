@@ -8,15 +8,15 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
   <header class="navbar">
     <div class="logo">Egland Morina</div>
     <nav>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#learning">Learning Path</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#labs">Cybersecurity Labs</a></li>
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#attendance">Trainings</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -24,28 +24,23 @@
     </nav>
   </header>
 
-  <!-- HERO -->
   <section class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <span class="hero-badge">Cybersecurity Portfolio</span>
       <h1>Egland Morina</h1>
       <p class="hero-subtitle">
-        Highly motivated student focused on building a strong career in cybersecurity.
-        Developing skills in networking, system security, ethical hacking, and web technologies.
+        Highly motivated student focused on cybersecurity, networking, Linux, ethical hacking,
+        and practical SOC preparation through hands-on labs and real technical projects.
       </p>
 
       <div class="hero-buttons">
         <a href="#projects" class="btn btn-primary">View Projects</a>
         <a href="#certifications" class="btn btn-secondary">View Certifications</a>
-        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        <a href="cv/Egland-Morina-CV.pdf" class="btn btn-secondary" target="_blank">Download CV</a>
       </div>
 
       <div class="hero-stats">
-        <div class="stat-box">
-          <h3>Top 10</h3>
-          <p>CTF Placement</p>
-        </div>
         <div class="stat-box">
           <h3>10+</h3>
           <p>Additional Trainings</p>
@@ -62,7 +57,6 @@
     </div>
   </section>
 
-  <!-- ABOUT -->
   <section id="about" class="section">
     <div class="container two-column">
       <div class="card">
@@ -89,9 +83,9 @@
           <span>Nmap</span>
           <span>Wireshark</span>
           <span>Burp Suite</span>
+          <span>Python</span>
           <span>HTML</span>
           <span>CSS</span>
-          <span>Python</span>
           <span>Git</span>
           <span>GitHub</span>
         </div>
@@ -99,14 +93,35 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
+  <section id="learning" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Current Learning Path</h2>
+        <p>Focused learning direction instead of random certificates.</p>
+      </div>
+
+      <div class="learning-grid">
+        <div class="learning-card">
+          <h3>TryHackMe SOC Level 1</h3>
+          <p>Building practical SOC analyst skills through alerts, logs, investigation flow, and security fundamentals.</p>
+        </div>
+        <div class="learning-card">
+          <h3>Wireshark & Network Analysis</h3>
+          <p>Practicing packet analysis, protocols, suspicious traffic patterns, and basic network forensics.</p>
+        </div>
+        <div class="learning-card">
+          <h3>SIEM & Incident Response Basics</h3>
+          <p>Learning how alerts are investigated, documented, escalated, and connected to real-world attacks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="projects" class="section">
     <div class="container">
       <div class="section-title">
         <h2>Projects</h2>
-        <p>
-          This section is ready for real work. Right now it is honest, not fake.
-        </p>
+        <p>Selected projects that show practical cybersecurity and web development skills.</p>
       </div>
 
       <div class="projects-grid">
@@ -115,10 +130,7 @@
           <div class="project-content">
             <span class="project-type">Cybersecurity / Python</span>
             <h3>Password Strength Checker</h3>
-            <p>
-              A Flask web application that checks password strength and gives feedback
-              to improve security.
-            </p>
+            <p>A Flask web application that checks password strength and gives feedback to improve security.</p>
             <div class="project-footer project-links">
               <a class="project-btn" href="https://password-checker-m28e.onrender.com" target="_blank">Live Demo</a>
               <a class="project-btn project-btn-secondary" href="https://github.com/EglandMorina/password-checker" target="_blank">GitHub</a>
@@ -127,30 +139,24 @@
         </div>
 
         <div class="project-card">
-          <img src="images/web-development.png" alt="Web Project Placeholder" />
+          <img src="images/web-development.png" alt="Web Development Project" />
           <div class="project-content">
             <span class="project-type">Frontend / Web Development</span>
-            <h3>Web Development Project</h3>
-            <p>
-              Reserved for a polished responsive website project such as Market Ftoni
-              or another strong frontend build.
-            </p>
+            <h3>Responsive Website Project</h3>
+            <p>A polished responsive website project built with HTML, CSS, and clean structure for real-world use.</p>
             <div class="project-footer">
-              <span class="status">Coming Soon</span>
+              <span class="status">In Progress</span>
             </div>
           </div>
         </div>
 
         <div class="project-card project-card-empty">
           <div class="project-content">
-            <span class="project-type">Future Slot</span>
-            <h3>More Projects Soon</h3>
-            <p>
-              This slot is intentionally left ready for future work. Add real projects here
-              instead of fake claims.
-            </p>
+            <span class="project-type">Cybersecurity Documentation</span>
+            <h3>Nmap Scan Report</h3>
+            <p>A future technical report documenting basic host discovery, port scanning, service detection, and findings.</p>
             <div class="project-footer">
-              <span class="status">Waiting for real work</span>
+              <span class="status">Planned</span>
             </div>
           </div>
         </div>
@@ -158,144 +164,135 @@
     </div>
   </section>
 
-  <!-- ACHIEVEMENTS -->
-  <section id="achievements" class="section">
+  <section id="labs" class="section">
     <div class="container">
       <div class="section-title">
-        <h2>Achievements & Competitions</h2>
-        <p>
-          Practical cybersecurity achievements, competitions, and recognitions.
-        </p>
+        <h2>Cybersecurity Labs</h2>
+        <p>Hands-on practice matters more than only listing certificates.</p>
       </div>
 
-      <div class="achievement-grid">
-        <div class="achievement-card achievement-main">
-          <div class="achievement-top">
-            <img src="images/tjctf-2026.jpg" alt="TJCTF 2026 Certificate" />
-          </div>
-          <div class="achievement-content">
-            <span class="issuer">KSAL Cyber Team</span>
-            <h3>TJCTF 2026 — 9th Place</h3>
-            <p>
-              Placed 9th as part of KSAL Cyber Team during TJCTF 2026,
-              showing practical problem-solving, teamwork, and cybersecurity competition experience.
-            </p>
-            <div class="cert-tags">
-              <span>CTF</span>
-              <span>Teamwork</span>
-              <span>Top 10</span>
-            </div>
-          </div>
+      <div class="labs-grid">
+        <div class="lab-card">
+          <h3>TryHackMe Pre Security</h3>
+          <p>Completed foundational rooms covering networking, web basics, Linux, and security concepts.</p>
+          <span>Foundation</span>
         </div>
 
-        <div class="achievement-card">
-          <div class="achievement-top">
-            <img src="images/mirenjohje.jpg" alt="Recognition Certificate" />
-          </div>
-          <div class="achievement-content">
-            <span class="issuer">IAAP “Rifat Gjota”</span>
-            <h3>Recognition Certificate</h3>
-            <p>
-              Recognition for successful representation and achievement in a school-level competition.
-            </p>
-            <div class="cert-tags">
-              <span>Recognition</span>
-              <span>Achievement</span>
-            </div>
-          </div>
+        <div class="lab-card">
+          <h3>Wireshark Practice</h3>
+          <p>Analyzed packets, protocols, DNS, HTTP traffic, and basic suspicious network behavior.</p>
+          <span>Network Analysis</span>
+        </div>
+
+        <div class="lab-card">
+          <h3>Nmap Practice</h3>
+          <p>Practiced host discovery, port scanning, service enumeration, timing options, and scan interpretation.</p>
+          <span>Enumeration</span>
+        </div>
+
+        <div class="lab-card">
+          <h3>SOC Alert Triage</h3>
+          <p>Learning how to review alerts, identify false positives, document findings, and escalate suspicious activity.</p>
+          <span>SOC Preparation</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CERTIFICATIONS -->
   <section id="certifications" class="section">
     <div class="container">
       <div class="section-title">
         <h2>Certifications</h2>
-        <p>
-          Certifications completed during my cybersecurity learning path, focused on networking, IT fundamentals, and SOC preparation.
-        </p>
+        <p>Certifications completed during my cybersecurity learning path, focused on networking, IT fundamentals, and SOC preparation.</p>
       </div>
 
       <div class="cert-grid">
         <div class="cert-card">
-          <div class="cert-top">
-            <img src="images/cisco.png" alt="Cisco Certificate" class="cert-image" />
-          </div>
+          <a href="images/ccna.pdf" target="_blank" class="cert-top">
+            <img src="images/cisco.png" alt="CCNA Introduction to Networks Certificate" class="cert-image" />
+          </a>
           <div class="cert-content">
             <span class="issuer">Cisco Networking Academy</span>
             <h3>CCNA: Introduction to Networks</h3>
             <p>Strong foundational networking certification.</p>
+            <a href="images/ccna.pdf" target="_blank" class="view-cert">View Certificate</a>
           </div>
         </div>
 
         <div class="cert-card">
-          <div class="cert-top">
-            <img src="images/cisco.png" alt="Cisco IT Essentials Certificate" class="cert-image" />
+          <a href="images/ccna2.pdf" target="_blank" class="cert-top">
+            <img src="images/cisco.png" alt="CCNA Switching Routing and Wireless Essentials Certificate" class="cert-image" />
+          </a>
+          <div class="cert-content">
+            <span class="issuer">Cisco Networking Academy</span>
+            <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+            <p>Networking certification focused on switching, routing, wireless essentials, and practical network configuration.</p>
+            <a href="images/ccna2.pdf" target="_blank" class="view-cert">View Certificate</a>
           </div>
+        </div>
+
+        <div class="cert-card">
+          <a href="images/cisco.png" target="_blank" class="cert-top">
+            <img src="images/cisco.png" alt="Cisco IT Essentials Certificate" class="cert-image" />
+          </a>
           <div class="cert-content">
             <span class="issuer">Cisco Networking Academy</span>
             <h3>IT Essentials</h3>
             <p>Core IT systems, troubleshooting, and technical fundamentals.</p>
+            <a href="images/cisco.png" target="_blank" class="view-cert">View Certificate</a>
           </div>
         </div>
 
         <div class="cert-card cert-foundation">
-  <div class="cert-top">
-    <img src="images/tryhackme-sec0.png" alt="TryHackMe Pre Security SEC0 Certificate" class="cert-image" />
-  </div>
-
-  <div class="cert-content">
-    <span class="issuer">TryHackMe</span>
-    <h3>Pre Security — SEC0</h3>
-
-    <p>
-      Completed foundational cybersecurity learning path covering networking,
-      web fundamentals, Linux basics, and core security concepts.
-    </p>
-
-    <p class="cert-next">
-      <strong>Next:</strong> SOC Level 1 & Real Incident Analysis
-    </p>
-
-    <div class="cert-tags">
-      <span>Foundation</span>
-      <span>SOC Preparation</span>
-    </div>
-  </div>
-</div>
-        
-        <div class="cert-card">
-          <div class="cert-top cert-placeholder">
-            <img src="images/coming-python2.png" alt="Cisco IT Essentials Certificate" class="cert-image" style="width:200px; height: 120px;" />
+          <a href="images/certifikata_sec0_tryhackme.pdf" target="_blank" class="cert-top">
+            <img src="images/tryhackme-sec0.png" alt="TryHackMe Pre Security SEC0 Certificate" class="cert-image" />
+          </a>
+          <div class="cert-content">
+            <span class="issuer">TryHackMe</span>
+            <h3>Pre Security — SEC0</h3>
+            <p>Completed foundational cybersecurity learning path covering networking, web fundamentals, Linux basics, and core security concepts.</p>
+            <p class="cert-next"><strong>Next:</strong> SOC Level 1 & Real Incident Analysis</p>
+            <div class="cert-tags">
+              <span>Foundation</span>
+              <span>SOC Preparation</span>
+            </div>
+            <a href="images/certifikata_sec0_tryhackme.pdf" target="_blank" class="view-cert">View Certificate</a>
           </div>
+        </div>
+
+        <div class="cert-card">
+          <a href="images/coming-python2.png" target="_blank" class="cert-top cert-placeholder">
+            <img src="images/coming-python2.png" alt="COM-ING Python Certificate" class="cert-image small-cert" />
+          </a>
           <div class="cert-content">
             <span class="issuer">COM-ING</span>
             <h3>Python Fundamentals</h3>
             <p>Programming fundamentals in Python.</p>
+            <a href="images/coming-python2.png" target="_blank" class="view-cert">View Certificate</a>
           </div>
         </div>
 
         <div class="cert-card">
-          <div class="cert-top cert-placeholder">
-            <img src="images/coming-python2.png" alt="Cisco IT Essentials Certificate" class="cert-image" style="width:200px; height: 120px;" />
-          </div>
+          <a href="images/coming-python2.png" target="_blank" class="cert-top cert-placeholder">
+            <img src="images/coming-python2.png" alt="COM-ING Web Programming Certificate" class="cert-image small-cert" />
+          </a>
           <div class="cert-content">
             <span class="issuer">COM-ING</span>
             <h3>Bazat e Programimit në Web</h3>
             <p>Core web programming foundations.</p>
+            <a href="images/coming-python2.png" target="_blank" class="view-cert">View Certificate</a>
           </div>
         </div>
 
         <div class="cert-card">
-          <div class="cert-top">
+          <a href="images/cactus.png" target="_blank" class="cert-top">
             <img src="images/cactus.png" alt="Cacttus Certificate" class="cert-image" />
-          </div>
+          </a>
           <div class="cert-content">
             <span class="issuer">Cacttus Education</span>
             <h3>AI-Driven CyberSecurity Training</h3>
             <p>Specialized cybersecurity training participation.</p>
+            <a href="images/cactus.png" target="_blank" class="view-cert">View Certificate</a>
           </div>
         </div>
 
@@ -313,15 +310,11 @@
     </div>
   </section>
 
-
-  <!-- ADDITIONAL TRAINING -->
   <section id="attendance" class="section">
     <div class="container">
       <div class="section-title">
         <h2>Additional Training & Attendance</h2>
-        <p>
-          Workshops, participation certificates, and extra learning activities.
-        </p>
+        <p>Workshops, participation certificates, and extra learning activities.</p>
       </div>
 
       <div class="attendance-grid">
@@ -343,7 +336,6 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
   <section id="contact" class="section">
     <div class="container contact-grid">
       <div class="card">
@@ -360,7 +352,7 @@
             <span>GitHub</span>
             <strong>github.com/EglandMorina</strong>
           </a>
-          <a href="https://www.linkedin.com/in/egland-morina-bb3211369?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+          <a href="https://www.linkedin.com/in/egland-morina-bb3211369" target="_blank">
             <span>LinkedIn</span>
             <strong>Egland Morina</strong>
           </a>
