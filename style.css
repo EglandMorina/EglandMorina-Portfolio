@@ -570,3 +570,62 @@ img {
     text-align: center;
   }
 }
+
+
+.learning-grid,
+.labs-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.learning-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.labs-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.learning-card,
+.lab-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.learning-card h3,
+.lab-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.learning-card p,
+.lab-card p {
+  color: #cbd5e1;
+}
+
+.lab-card span {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.10);
+  border: 1px solid rgba(34, 211, 238, 0.20);
+  color: #67e8f9;
+  font-size: 12px;
+}
+
+@media (max-width: 1100px) {
+  .learning-grid,
+  .labs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .learning-grid,
+  .labs-grid {
+    grid-template-columns: 1fr;
+  }
+}
